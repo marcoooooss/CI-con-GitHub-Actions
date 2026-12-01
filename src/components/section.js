@@ -3,11 +3,11 @@ export function Section(title, description) {
 
   const h2 = document.createElement("h2");
   h2.textContent = title;
-  section.appendChild(h2);
+section.appendChild(h2);
 
-  if (description) {
+if (description) {
     const p = document.createElement("p");
-    p.textContent = description;
+p.textContent = description;
     section.appendChild(p);
   }
 
