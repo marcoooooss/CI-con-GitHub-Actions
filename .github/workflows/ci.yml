@@ -2,9 +2,9 @@ name: Integración Continua (CI)
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
+    branches: [main]
 
 jobs:
   build:
@@ -24,6 +24,12 @@ jobs:
 
       - name: Ejecutar Linter
         run: npm run lint
+
+      - name: Testear el proyecto
+        run: npm test
+
+      - name: Formatear el código con Prettier
+        run: npm run format:check
 
       - name: Compilar proyecto
         run: npm run build
