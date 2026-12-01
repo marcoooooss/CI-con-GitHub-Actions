@@ -6,6 +6,6 @@ describe("Section", () => {
   it("crea una sección con su título", () => {
     const section = Section("Hola");
     expect(section.tagName).toBe("SECTION");
-    expect(section.querySelector("h2").textContent).toBe("Hola");
+    expect(section.querySelector("h3").textContent).toBe("Hola");
   });
 });
